@@ -1,0 +1,3 @@
+Model,Accuracy,Macro F1,Training Time (seconds),Inference Time (seconds)
+TF-IDF + Logistic Regression,1.0,1.0,0.10447931289672852,0.008320093154907227
+DistilBERT,1.0,1.0,79.98510479927063,1.454911708831787
